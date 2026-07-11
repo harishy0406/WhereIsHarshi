@@ -1,0 +1,307 @@
+{
+  "version": "1.0",
+  "college": "VIT Vellore",
+  "department": "Integrated M.Sc Biotechnology",
+  "student": {
+    "name": "Friend",
+    "semester": "Current"
+  },
+
+  "buildings": {
+    "CDMM403": {
+      "building": "CDMM",
+      "room": "403"
+    },
+    "PRP250": {
+      "building": "PRP",
+      "room": "250"
+    },
+    "SMV220": {
+      "building": "SMV",
+      "room": "220"
+    },
+    "SMV214": {
+      "building": "SMV",
+      "room": "214"
+    },
+    "SMV116": {
+      "building": "SMV",
+      "room": "116"
+    },
+    "MB229": {
+      "building": "MB",
+      "room": "229"
+    },
+    "TT109": {
+      "building": "TT",
+      "room": "109"
+    },
+    "SMV225": {
+      "building": "SMV",
+      "room": "225"
+    }
+  },
+
+  "subjects": {
+    "TBIT303L": {
+      "name": "Biostatistics",
+      "shortName": "Biostat",
+      "type": "Theory",
+      "emoji": "📊",
+      "color": "#3498db"
+    },
+    "TBIT301L": {
+      "name": "Analytical Techniques",
+      "shortName": "Analytical Tech",
+      "type": "Theory",
+      "emoji": "🔬",
+      "color": "#2ecc71"
+    },
+    "TBIT302L": {
+      "name": "Bioprocess Engineering",
+      "shortName": "Bioprocess",
+      "type": "Theory",
+      "emoji": "⚗️",
+      "color": "#f39c12"
+    },
+    "TBIT308L": {
+      "name": "Pharmaceutical Biotechnology",
+      "shortName": "Pharma Biotech",
+      "type": "Theory",
+      "emoji": "💊",
+      "color": "#9b59b6"
+    },
+    "TRES102L": {
+      "name": "Research Methodology",
+      "shortName": "Research Methods",
+      "type": "Theory",
+      "emoji": "📚",
+      "color": "#34495e"
+    },
+    "TFRE101L": {
+      "name": "French",
+      "shortName": "French",
+      "type": "Theory",
+      "emoji": "🇫🇷",
+      "color": "#16a085"
+    },
+    "TBIT312E": {
+      "name": "Plant Tissue Culture",
+      "shortName": "Plant Tissue",
+      "type": "Embedded Theory + Lab",
+      "emoji": "🌱",
+      "color": "#27ae60"
+    },
+    "TBIT301P": {
+      "name": "Analytical Techniques Lab",
+      "shortName": "Analytical Lab",
+      "type": "Lab",
+      "emoji": "🧪",
+      "color": "#8e44ad"
+    },
+    "TBIT302P": {
+      "name": "Bioprocess Engineering Lab",
+      "shortName": "Bioprocess Lab",
+      "type": "Lab",
+      "emoji": "⚙️",
+      "color": "#d35400"
+    }
+  },
+
+  "schedule": {
+    "Monday": [
+      {
+        "start": "08:00",
+        "end": "08:50",
+        "slot": "A1",
+        "subjectCode": "TBIT303L",
+        "subject": "Biostatistics",
+        "type": "Theory",
+        "building": "CDMM403"
+      },
+      {
+        "start": "09:00",
+        "end": "09:50",
+        "slot": "F1",
+        "subjectCode": "TBIT308L",
+        "subject": "Pharmaceutical Biotechnology",
+        "type": "Theory",
+        "building": "PRP250"
+      },
+      {
+        "start": "10:00",
+        "end": "10:50",
+        "slot": "D1",
+        "subjectCode": "TBIT302L",
+        "subject": "Bioprocess Engineering",
+        "type": "Theory",
+        "building": "SMV220"
+      },
+      {
+        "start": "11:00",
+        "end": "11:50",
+        "slot": "TB1",
+        "subjectCode": "TBIT301L",
+        "subject": "Analytical Techniques",
+        "type": "Theory",
+        "building": "MB229"
+      },
+      {
+        "start": "12:00",
+        "end": "12:50",
+        "slot": "TG1",
+        "subjectCode": "TRES102L",
+        "subject": "Research Methodology",
+        "type": "Theory",
+        "building": "SMV214"
+      }
+    ],
+
+    "Tuesday": [
+      {
+        "start": "08:00",
+        "end": "08:50",
+        "slot": "B1",
+        "subjectCode": "TBIT301L",
+        "subject": "Analytical Techniques",
+        "type": "Theory",
+        "building": "MB229"
+      },
+      {
+        "start": "09:00",
+        "end": "09:50",
+        "slot": "G1",
+        "subjectCode": "TRES102L",
+        "subject": "Research Methodology",
+        "type": "Theory",
+        "building": "SMV214"
+      },
+      {
+        "start": "10:00",
+        "end": "10:50",
+        "slot": "E1",
+        "subjectCode": "TFRE101L",
+        "subject": "French",
+        "type": "Theory",
+        "building": "SMV220"
+      },
+      {
+        "start": "11:40",
+        "end": "13:20",
+        "slot": "L11-L12",
+        "subjectCode": "TBIT312E",
+        "subject": "Plant Tissue Culture",
+        "type": "ELA Lab",
+        "building": "TT109"
+      },
+      {
+        "start": "18:00",
+        "end": "18:50",
+        "slot": "TAA2",
+        "subjectCode": "TBIT312E",
+        "subject": "Plant Tissue Culture",
+        "type": "Theory",
+        "building": "SMV116"
+      }
+    ],
+
+    "Wednesday": [
+      {
+        "start": "09:00",
+        "end": "09:50",
+        "slot": "A1",
+        "subjectCode": "TBIT303L",
+        "subject": "Biostatistics",
+        "type": "Theory",
+        "building": "CDMM403"
+      },
+      {
+        "start": "10:00",
+        "end": "10:50",
+        "slot": "F1",
+        "subjectCode": "TBIT308L",
+        "subject": "Pharmaceutical Biotechnology",
+        "type": "Theory",
+        "building": "PRP250"
+      }
+    ],
+
+    "Thursday": [
+      {
+        "start": "08:00",
+        "end": "08:50",
+        "slot": "D1",
+        "subjectCode": "TBIT302L",
+        "subject": "Bioprocess Engineering",
+        "type": "Theory",
+        "building": "SMV220"
+      },
+      {
+        "start": "09:00",
+        "end": "09:50",
+        "slot": "B1",
+        "subjectCode": "TBIT301L",
+        "subject": "Analytical Techniques",
+        "type": "Theory",
+        "building": "MB229"
+      },
+      {
+        "start": "10:00",
+        "end": "10:50",
+        "slot": "G1",
+        "subjectCode": "TRES102L",
+        "subject": "Research Methodology",
+        "type": "Theory",
+        "building": "SMV214"
+      },
+      {
+        "start": "16:00",
+        "end": "19:20",
+        "slot": "L51-L54",
+        "subjectCode": "TBIT301P",
+        "subject": "Analytical Techniques Lab",
+        "type": "LO Lab",
+        "building": "TT109"
+      }
+    ],
+
+    "Friday": [
+      {
+        "start": "08:00",
+        "end": "08:50",
+        "slot": "E1",
+        "subjectCode": "TFRE101L",
+        "subject": "French",
+        "type": "Theory",
+        "building": "SMV220"
+      },
+      {
+        "start": "11:00",
+        "end": "11:50",
+        "slot": "TF1",
+        "subjectCode": "TBIT308L",
+        "subject": "Pharmaceutical Biotechnology",
+        "type": "Theory",
+        "building": "PRP250"
+      },
+      {
+        "start": "12:00",
+        "end": "12:50",
+        "slot": "TD1",
+        "subjectCode": "TBIT302L",
+        "subject": "Bioprocess Engineering",
+        "type": "Theory",
+        "building": "SMV220"
+      },
+      {
+        "start": "14:00",
+        "end": "17:30",
+        "slot": "L55-L58",
+        "subjectCode": "TBIT302P",
+        "subject": "Bioprocess Engineering Lab",
+        "type": "LO Lab",
+        "building": "SMV225"
+      }
+    ]
+  }
+}
