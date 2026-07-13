@@ -595,6 +595,15 @@
     }
 
     /* ========================================
+       STATUS SECTION CONTAINER
+       ======================================== */
+    #statusSection {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+
+    /* ========================================
        CURRENT STATUS CARD
        ======================================== */
     .status-card {
@@ -2167,6 +2176,10 @@
       .free-time-card { padding: var(--space-4); }
       .contact-btn { padding: var(--space-2) var(--space-3); gap: var(--space-1); }
       .greeting-avatar { width: 56px; height: 56px; }
+      .subject-card { flex-wrap: wrap; }
+      .subject-card .subject-progress { flex-basis: 100%; text-align: center; margin-top: var(--space-3); padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
+      .next-content { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+      .location-building { font-size: var(--text-2xl); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -2776,19 +2789,12 @@
             <div class="subject-card">
               <span class="subject-emoji" aria-hidden="true">${subjectInfo.emoji}</span>
               <div class="subject-info">
-                <div class="subject-name">${subjectInfo.name}</div>
+                <div class="subject-name">${subjectInfo.shortName}</div>
                 <div class="subject-type">
                   <span class="tag ${subjectInfo.category}">${subjectInfo.type}</span>
                   <span>•</span>
                   <span>${minutesToTime(currentClass.startMins, state.settings.hour24)} - ${minutesToTime(currentClass.endMins, state.settings.hour24)}</span>
                 </div>
-              </div>
-              <div class="subject-progress">
-                <svg class="progress-ring" viewBox="0 0 80 80">
-                  <circle class="progress-ring-bg" cx="40" cy="40" r="30"/>
-                  <circle class="progress-ring-fill" cx="40" cy="40" r="30" style="stroke-dashoffset: ${188.5 - (188.5 * progress / 100)}"/>
-                </svg>
-                <span class="progress-text">${Math.round(progress)}%</span>
               </div>
             </div>
             <div class="time-remaining">
@@ -2874,7 +2880,7 @@
           <div class="free-card">
             <div class="free-icon" aria-hidden="true">🎉</div>
             <h3 class="free-title">FREE PERIOD!</h3>
-            <p class="free-subtitle">Harshi has no class right now. Perfect time to ping her! 💚</p>
+            <p class="free-subtitle">Harshi's free right now! Go spam her with memes, she can't escape 💚</p>
             ${nextInfo}
           </div>
         `;
@@ -2891,8 +2897,8 @@
         html = `
           <div class="free-card">
             <div class="free-icon" aria-hidden="true">🌙</div>
-            <h3 class="free-title">CLASSES DONE!</h3>
-            <p class="free-subtitle">All classes finished for today. Harshi is officially offline! 📵</p>
+            <h3 class="free-title">HARSHI WENT HOME! 🏠</h3>
+            <p class="free-subtitle">All classes done for today. She's probably already halfway to the hostel gate!</p>
           </div>
         `;
 
@@ -2909,8 +2915,8 @@
           html = `
             <div class="free-card">
               <div class="free-icon" aria-hidden="true">☕</div>
-              <h3 class="free-title">DAY NOT STARTED</h3>
-              <p class="free-subtitle">First class: ${firstSubjectInfo.name} at ${firstBuildingInfo.building} Block (${minutesToTime(timeToMinutes(firstClass.start), state.settings.hour24)})</p>
+              <h3 class="free-title">NOT YET, HARSHI! ☕</h3>
+              <p class="free-subtitle">Day hasn't started. First up: ${firstSubjectInfo.name} at ${firstBuildingInfo.building} Block (${minutesToTime(timeToMinutes(firstClass.start), state.settings.hour24)}) — wake-up call pending!</p>
               <div class="free-next">
                 <span>Day starts at</span>
                 <span class="time">${minutesToTime(timeToMinutes(firstClass.start), state.settings.hour24)}</span>
@@ -2922,7 +2928,7 @@
             <div class="free-card">
               <div class="free-icon" aria-hidden="true">😴</div>
               <h3 class="free-title">NO CLASSES TODAY</h3>
-              <p class="free-subtitle">It's a free day! Harshi is probably sleeping in 😴</p>
+              <p class="free-subtitle">No classes today! Harshi's in her natural habitat: bed, phone, snacks 😴</p>
             </div>
           `;
         }
@@ -2979,7 +2985,7 @@
       } else {
         // Gap before first class
         const firstStart = timeToMinutes(schedule[0].start);
-        if (firstStart > 0) {
+        if (firstStart >= 60) {
           freePeriods.push({ start: 0, end: firstStart, desc: 'Before classes start' });
         }
 
@@ -2994,14 +3000,14 @@
           const walkTime = prevBuilding !== nextBuilding ? getWalkingTime(prevBuilding, nextBuilding) : 0;
           const gapStart = currEnd + walkTime;
           const gapEnd = nextStart;
-          if (gapEnd - gapStart >= 5) {
+          if (gapEnd - gapStart >= 60) {
             freePeriods.push({ start: gapStart, end: gapEnd, desc: 'Break between classes' });
           }
         }
 
         // Gap after last class
         const lastEnd = timeToMinutes(schedule[schedule.length - 1].end);
-        if (lastEnd < 1440) {
+        if (lastEnd <= 1380) {
           freePeriods.push({ start: lastEnd, end: 1440, desc: 'After classes finish' });
         }
       }
