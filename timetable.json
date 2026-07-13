@@ -186,6 +186,16 @@
         "building": "SMV220"
       },
       {
+        "start": "10:50",
+        "end": "11:40",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
+      },
+      {
         "start": "11:40",
         "end": "13:20",
         "slot": "L11-L12",
@@ -193,6 +203,16 @@
         "subject": "Plant Tissue Culture",
         "type": "ELA Lab",
         "building": "TT109"
+      },
+      {
+        "start": "13:20",
+        "end": "18:00",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
       },
       {
         "start": "18:00",
@@ -206,6 +226,16 @@
     ],
 
     "Wednesday": [
+      {
+        "start": "08:00",
+        "end": "09:00",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
+      },
       {
         "start": "09:00",
         "end": "09:50",
@@ -255,6 +285,16 @@
         "building": "SMV214"
       },
       {
+        "start": "10:50",
+        "end": "16:00",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
+      },
+      {
         "start": "16:00",
         "end": "19:20",
         "slot": "L51-L54",
@@ -276,6 +316,16 @@
         "building": "SMV220"
       },
       {
+        "start": "08:50",
+        "end": "11:00",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
+      },
+      {
         "start": "11:00",
         "end": "11:50",
         "slot": "TF1",
@@ -292,6 +342,16 @@
         "subject": "Bioprocess Engineering",
         "type": "Theory",
         "building": "SMV220"
+      },
+      {
+        "start": "12:50",
+        "end": "14:00",
+        "slot": "",
+        "subjectCode": "",
+        "subject": "Free",
+        "type": "free",
+        "building": "",
+        "isFree": true
       },
       {
         "start": "14:00",
